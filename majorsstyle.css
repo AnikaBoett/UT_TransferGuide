@@ -1,0 +1,454 @@
+
+@font-face {
+    font-family: 'MyFont';
+    src: url('fonts/Trailblazers-Font-b.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Bison';
+    src: url('fonts/Bison-Bold(PersonalUse).ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    min-height: 100vh;
+    position: relative;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+}
+
+.section {
+  position: relative;
+  margin: 40px 0;
+  min-height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.line {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 5px;
+  background-color: #003058;
+  transform: translateY(-50%);
+  z-index: 0;
+}
+
+.box {
+  position: relative;
+  background-color: white;
+  padding: 40px;
+  max-width: 60%;
+  z-index: 1;
+}
+
+#InstructionsTitle {
+    font-family: Bison, Helvetica, sans-serif;
+    font-size: 60px;
+    color: #003058;
+    padding-bottom: 10px;
+
+}
+
+/*Hero and Top Text*/
+
+.bannerHero {
+    background-image: url("images/transfer_guide_banner.jpg");
+    height: 50vh;
+    display:flex;
+    align-items: center;
+}
+
+.heroText {
+    background-color: rgb(0, 0, 0, 0.8);
+    text-align: center;
+    width: 25%;
+    color: white;
+    font-family: 'MyFont';
+    padding: 20px 10px 20px 10px;
+    margin: 100px;
+}
+
+.disclosure {
+    font-family: Helvetica, sans-serif;
+    font-size: 20px;
+}
+
+h3 {
+    font-size: 50px;
+    font-family: Bison, Helvetica, sans-serif;
+    padding: 20px 0px 20px 0px;
+    color:#003058;
+}
+
+#pageName {
+    font-size: 60px;
+}
+
+a {
+    color: #BA1C21;
+}
+
+#MailNoUnderline {
+    text-decoration: none;
+}
+
+
+
+h1 {
+    font-family: Helvetica, sans-serif;
+}
+
+.bodyMargins {
+    margin: 10px 200px 10px 200px;
+}
+
+
+.threeSteps {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+/*Main Body*/
+
+#bodyText {
+    margin-left: 200px;
+    margin-right: 200px;
+    margin-top: 10px;
+}
+
+#degreeNav {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    height: 40px;
+    margin-bottom: 10px;
+}
+
+#decorativeLine {
+    border-top: 5px solid #003058;
+}
+
+.decorativeLine2 {
+    border: none;
+    border-top: 5px solid #003058;
+    padding-bottom: 20px;
+}
+
+.decorativeLine3 {
+    border: none;
+    border-top: 5px solid #003058;
+}
+
+/*Bottom of Page*/
+
+#pageBottom {
+    height: 300px;
+}
+
+#addressFlex {
+    display: flex;
+    padding: 30px 0px;
+    justify-content: space-between;
+}
+
+#MailingAddress {
+    display: flex;
+    flex-direction: column;
+}
+
+#ContactAddress {
+    display: flex;
+    flex-direction: column;
+    padding-right: 200px;
+}
+
+#pageBottom {
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-left: 200px;
+}
+
+#ContactLine {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+#ContactLine h2 {
+  margin: 0;
+  white-space: nowrap;
+}
+
+#ContactLine::after {
+  content: "";
+  flex: 1;
+  height: 4px;
+  background-color: #003058;
+  margin-left: 20px;
+}
+
+#gapGap {
+    height: 50px;
+}
+
+#contactWord {
+    font-family: Bison, Helvetica, sans-serif;
+    color: #003058;
+    font-size: 50px;
+}
+
+#MailingAddress {
+    font-family: Helvetica, sans-serif;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-size: 20px;
+}
+
+#MailingTitle {
+    font-weight: bold;
+    padding-bottom: 20px;
+}
+
+#ContactAddress {
+    font-family: Helvetica, sans-serif;
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+#RegistrarOffice {
+    font-family: Bison, Helvetica, sans-serif;
+    font-size: 40px;
+    color: #003058;
+    padding-bottom: 10px;
+}
+
+#bottomOfPage {
+    padding-bottom: 100px;
+    border-top: 5px solid #003058;
+}
+
+.requirement_completed {
+    display: grid;
+    grid-template-columns: 200px 250px 1fr;
+    align-items: center;
+    gap: 10px;
+    padding: 5px;
+}
+
+.requirement_missing {
+    display: grid;
+    grid-template-columns: 200px 250px 1fr;
+    align-items: center;
+    gap: 10px;
+    padding: 5px;
+}
+
+.requirementTitle {
+    color:#003058;
+    font-size: 30px;
+    font-family: Bison, Helvetica, sans-serif;
+}
+
+#checkmark {
+    color: white;
+    background-color: #003058;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+}
+
+#xBox {
+    color: white;
+    background-color: #BA1C21;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    font-family: Helvetica, sans-serif;
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 20px;
+  height: 20px;
+  margin-right: 8px;
+
+  border-radius: 50%;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* Completed = green circle with check */
+.status.complete {
+  background-color: #2e7d32;
+  color: white;
+}
+
+.status.complete::after {
+  content: "✓";
+}
+
+/* Incomplete = gray circle */
+.status.incomplete {
+  border: 2px solid #aaa;
+}
+
+.status.incomplete::after {
+  content: "";
+}
+
+#reqName {
+    font-family: Helvetica, sans-serif;
+    justify-self: start;
+}
+
+h4 {
+    color: black;
+    font-size: 20px;
+    font-family: Bison, Helvetica, sans-serif;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+.core-row {
+  display: grid;
+  grid-template-columns: 90px 1fr 120px 80px;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 10px;
+  border-bottom: 1px solid #ddd;
+  font-family: Helvetica, sans-serif;
+  font-size: 15px;
+}
+
+.core-header {
+  font-weight: bold;
+  background-color: #f3f6f8;
+  border-bottom: 2px solid #003058;
+  font-family: Bison, Helvetica, sans-serif;
+  font-size: 20px;
+
+}
+
+.core-choose-group {
+  margin-top: 16px;
+  margin-bottom: 20px;
+}
+
+.choose-description {
+  font-weight: bold;
+  margin: 14px 0 8px;
+  font-family: Bison, Helvetica, sans-serif;
+  font-size: 20px;
+}
+
+.core-row .status {
+  margin: 0 auto;
+}
+
+.satisfied-row {
+  display: grid;
+  grid-template-columns: 90px 1fr 120px 80px;
+  align-items: center;
+  gap: 12px;
+  padding: 4px 10px 8px 10px;
+  font-family: Helvetica, sans-serif;
+  font-size: 15px;
+  color: grey;
+  background-color: #f8f8f8;
+  border-bottom: 1px solid #ddd;
+}
+
+.gened-block {
+  border-bottom: none;
+}
+
+#degreeNav {
+  position: relative; /* important for dropdown positioning */
+}
+
+#majorSearch {
+  width: 250px;
+  padding: 8px;
+  font-size: 14px;
+}
+
+#majorResults {
+  position: absolute;
+  top: 100%; /* directly below input */
+  left: 0;
+  width: 250px;
+
+  background: white;
+  border: 1px solid #ccc;
+  border-top: none;
+
+  max-height: 150px; /* 👈 limits visible items */
+  overflow-y: auto;  /* 👈 scroll */
+
+  z-index: 1000;
+
+  display: none; /* hidden until active */
+}
+
+.major-result {
+  padding: 8px;
+  cursor: pointer;
+}
+
+.major-result:hover {
+  background-color: #f0f0f0;
+}
+
+.series-row {
+  display: grid;
+  grid-template-columns: 90px 1fr 120px 80px;
+  align-items: start;
+  gap: 12px;
+  padding: 8px 10px;
+  border-bottom: 1px solid #ddd;
+  font-family: Helvetica, sans-serif;
+}
+
+.series-course-stack,
+.series-code-stack,
+.series-hours-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.lab-course {
+  margin-left: 18px;
+  font-size: 0.92rem;
+  color: #555;
+}
+
+.track-group {
+  margin-top: 18px;
+}
+
+.track-group .choose-description {
+  font-weight: bold;
+  margin-bottom: 6px;
+}

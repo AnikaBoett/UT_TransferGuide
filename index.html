@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Transfer Equivalency Search</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="bannerHero">
+    <div class="heroText">
+      <div id="schoolName">Utah Tech University</div>
+      <div id="pageName">Transfer Guide</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="line"></div>
+
+    <div class="box">
+      <div id="InstructionsTitle">Instructions</div>
+      <div class="disclosure">
+        Use this guide to help figure out what courses will transfer over to Utah Tech as.
+        All equivalency is ultimately up to the Registrar's office. Please reach out to 
+        <a href="mailto:records@utahtech.edu">records@utahtech.edu</a> with any questions.
+      </div>
+    </div>
+  </div>
+
+  <div class="bodyMargins">
+
+    <!--School Search-->
+    <div class="threeSteps">
+      <div>
+        <h3>1. Enter Your Institution</h3>
+        <div id="schoolSearchLine">
+          <div id="sideText">Institution:</div>
+          <div id="relativePositionSearch">
+            <input type="text" id="schoolSearch" class="schoolSearchBar" placeholder="Enter school name...">
+            <div id="schoolResults"></div>
+          </div>
+            <button id="schoolSearchButton">Search</button>
+        </div>
+      </div>
+
+      <!--File Upload; Does not appear until school is selected-->
+
+      <div id="fileUploadSlot">
+        <h3> 2. Upload A File (Optional) </h3>
+        <div id="UploadFileDiv">
+          <div id="UploadButtons">
+            <input type="file" id="fileUpload">
+            <button id="TransUploadButton" onclick="uploadFile()">Upload Transcript</button>
+          </div>
+          <div><div id="instructionsTitle">File Upload instructions: </div>
+                <ol>
+                    <li>Make sure your entire transcript is visible in the PDF or image</li>
+                    <li>Make sure your transcript is for the institution you’ve selected</li>
+                    <li>Select your file, then upload</li>
+                </ol>
+          </div>
+        </div>
+      </div>
+
+
+      <!--Manual Course Search; Does not appear until school is selected-->
+
+      <div id="courseSection">
+        <h3> 3. Select Your Courses </h3>
+        <div id="courseSelectFlex">
+          <div id="courseSearchBar">
+            <div id="sideText">Courses: </div>
+            <div id="courseInputBind">
+              <input type="text" id="courseSearch" placeholder="e.g. ACC 100">
+              <div id="courseResults"></div>
+            </div>
+          </div>
+          <div id="flexSelections">
+            <div id="selectedCourses"></div>
+                <!--Confirmation and Continue; Does not appear until school is selected-->
+            <button id="nextBtn" style="display:none;">
+              Continue to Major Selection →
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+    <div id="pageBottom">
+      <div id="ContactLine">
+        <h2 id="contactWord">Contact</h2>
+      </div>
+      
+      <div id="addressFlex"> 
+        <div id="MailingAddress">
+          <div id="MailingTitle">Mailing Address</div>
+          <div>Registrar's Office</div>
+          <div>Utah Tech University </div>
+          <div>225 S. University Ave.</div>
+          <div>St. George, UT, 84770</div>
+        </div>
+        <div id="ContactAddress">
+          <div id="RegistrarOffice">Registrar's Office</div>
+          <div><b>Email:</b> <a id="MailNoUnderline" href="mailto:records@utahtech.edu">records@utahtech.edu</a></div>
+          <div><b>Phone:</b> <a tel="+1435879406">435-879-4006</a></div>
+          <div><b>Fax:</b> <a tel="+14358794005">435-879-4005</a></div>
+          <div><b>Office:</b> Holland 1st Floor</div>
+        </div>
+      </div>
+    </div>
+
+    <hr id="bottomOfPage">
+
+<script src="app.js"></script>
+</body>
+</html>

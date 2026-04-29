@@ -1,0 +1,609 @@
+{
+  "EN": {
+    "name": "English",
+    "label": "ENGLISH (EN)",
+    "hours": "6",
+    "completion": "all",
+    "courses": [
+      {
+        "code": "ENGL 1010",
+        "title": "Introduction to Writing (EN)",
+        "hours": "3"
+      },
+      {
+        "code": "ENGL 2010",
+        "title": "Intermediate Writing Selected Topics (EN)",
+        "hours": "3"
+      }
+    ]
+  },
+  "MA": {
+    "name": "Mathematics",
+    "label": "MATHEMATICS (MA)",
+    "hours": "3-5",
+    "courses": [
+      {
+        "code": "MATH 1030",
+        "title": "Quantitative Reasoning (MA)",
+        "hours": "3"
+      },
+      {
+        "code": "MATH 1040",
+        "title": "Introduction to Statistics (MA)",
+        "hours": "3"
+      },
+      {
+        "code": "MATH 1050",
+        "title": "College Algebra / Pre-Calculus (MA)",
+        "hours": "3"
+      },
+      {
+        "code": "MATH 1060",
+        "title": "Trigonometry (MA)",
+        "hours": "3"
+      },
+      {
+        "code": "MATH 1080",
+        "title": "Pre-Calculus with Trigonometry (MA)",
+        "hours": "5"
+      },
+      {
+        "code": "MATH 1100",
+        "title": "Business Calculus (MA)",
+        "hours": "3"
+      },
+      {
+        "code": "MATH 1210",
+        "title": "Calculus I (MA)",
+        "hours": "4"
+      },
+      {
+        "code": "MATH 1220",
+        "title": "Calculus II (MA)",
+        "hours": "4"
+      },
+      {
+        "code": "MATH 2210",
+        "title": "Multivariable Calculus (MA)",
+        "hours": "4"
+      }
+    ]
+  },
+  "AI": {
+    "name": "American Institutions",
+    "label": "AMERICAN INSTITUTIONS (AI)",
+    "hours": "3-6",
+    "courses": [
+      {
+        "code": "ECON 1740",
+        "title": "Economic History of the U.S (AI)",
+        "hours": "3"
+      },
+      {
+        "code": "HIST 1700",
+        "title": "American History (AI)",
+        "hours": "3"
+      },
+      {
+        "code": "HIST 2700",
+        "title": "& HIST 2710",
+        "hours": "3"
+      },
+      {
+        "code": "POLS 1100",
+        "title": "American Government (AI)",
+        "hours": "3"
+      }
+    ]
+  },
+  "LS": {
+    "name": "Life Sciences",
+    "label": "LIFE SCIENCES (LS)",
+    "hours": "3-10",
+    "courses": [
+      {
+        "code": "BIOL 1010",
+        "title": "General Biology (LS)",
+        "hours": "3-10"
+      },
+      {
+        "code": "BIOL 1010",
+        "title": "& BIOL 1015",
+        "hours": "3-10"
+      },
+      {
+        "code": "BIOL 1200",
+        "title": "Human Biology (LS)",
+        "hours": "3-10"
+      },
+      {
+        "code": "BIOL 1610",
+        "title": "& BIOL 1615",
+        "hours": "3-10"
+      },
+      {
+        "code": "BIOL 2400",
+        "title": "& BIOL 2405",
+        "hours": "3-10"
+      },
+      {
+        "code": "BIOL 1300",
+        "title": "& BIOL 2320",
+        "hours": "3-10"
+      },
+      {
+        "code": "FSHD 1020",
+        "title": "Sci Foundations of Nutrition (LS)",
+        "hours": "3-10"
+      }
+    ]
+  },
+  "PS": {
+    "name": "Physical Sciences",
+    "label": "PHYSICAL SCIENCES (PS)",
+    "hours": "3-5",
+    "courses": [
+      {
+        "code": "CHEM 1010",
+        "title": "Introduction to Chemistry (PS)",
+        "hours": "3-5"
+      },
+      {
+        "code": "CHEM 1010",
+        "title": "& CHEM 1015",
+        "hours": "3-5"
+      },
+      {
+        "code": "CHEM 1020",
+        "title": "Culinary Chemistry (PS)",
+        "hours": "3-5"
+      },
+      {
+        "code": "CHEM 1110",
+        "title": "& CHEM 1115",
+        "hours": "3-5"
+      },
+      {
+        "code": "CHEM 1150",
+        "title": "& CHEM 1155",
+        "hours": "3-5"
+      },
+      {
+        "code": "CHEM 1200",
+        "title": "Preparation for Gen Chemistry (PS) (3 credits)",
+        "hours": "3-5"
+      },
+      {
+        "code": "CHEM 1210",
+        "title": "& CHEM 1215",
+        "hours": "3-5"
+      },
+      {
+        "code": "ENVS 1010",
+        "title": "Intro to Environmental Science (PS)",
+        "hours": "3-5"
+      },
+      {
+        "code": "GEO 1010",
+        "title": "Introduction to Geology (PS)",
+        "hours": "3-5"
+      },
+      {
+        "code": "GEO 1010",
+        "title": "& GEO 1015",
+        "hours": "3-5"
+      },
+      {
+        "code": "GEO 1020",
+        "title": "Life of the Past (PS)",
+        "hours": "3-5"
+      },
+      {
+        "code": "GEO 1040",
+        "title": "Introduction to Dinosaurs (PS)",
+        "hours": "3-5"
+      },
+      {
+        "code": "GEO 1040",
+        "title": "& GEO 1045",
+        "hours": "3-5"
+      },
+      {
+        "code": "GEO 1050",
+        "title": "& GEO 1055",
+        "hours": "3-5"
+      },
+      {
+        "code": "GEO 1080",
+        "title": "Introduction to Oceanography (PS)",
+        "hours": "3-5"
+      },
+      {
+        "code": "GEO 1080",
+        "title": "& GEO 1085",
+        "hours": "3-5"
+      },
+      {
+        "code": "GEO 1110",
+        "title": "& GEO 1115",
+        "hours": "3-5"
+      },
+      {
+        "code": "GEOG 1000",
+        "title": "Physical Geography (PS)",
+        "hours": "3-5"
+      },
+      {
+        "code": "GEOG 1000",
+        "title": "& GEOG 1005",
+        "hours": "3-5"
+      },
+      {
+        "code": "PHYS 1010",
+        "title": "Elementary Physics (PS)",
+        "hours": "3-5"
+      },
+      {
+        "code": "PHYS 1010",
+        "title": "& PHYS 1015",
+        "hours": "3-5"
+      },
+      {
+        "code": "PHYS 1040",
+        "title": "& PHYS 1045",
+        "hours": "3-5"
+      },
+      {
+        "code": "PHYS 2010",
+        "title": "& PHYS 2015",
+        "hours": "3-5"
+      },
+      {
+        "code": "PHYS 2210",
+        "title": "& PHYS 2215",
+        "hours": "3-5"
+      }
+    ]
+  },
+  "FA": {
+    "name": "Fine Arts",
+    "label": "FINE ARTS (FA)",
+    "hours": "3",
+    "courses": [
+      {
+        "code": "ART 1010",
+        "title": "Introduction to Art (FA)",
+        "hours": "3"
+      },
+      {
+        "code": "ART 1110",
+        "title": "Drawing and Composition (FA)",
+        "hours": "3"
+      },
+      {
+        "code": "ART 1120",
+        "title": "2-Dimensional Design (FA)",
+        "hours": "3"
+      },
+      {
+        "code": "ART 2060",
+        "title": "Digital Photography (FA)",
+        "hours": "3"
+      },
+      {
+        "code": "ART 2570",
+        "title": "Intro to Ceramics",
+        "hours": "3"
+      },
+      {
+        "code": "ARTH 2710",
+        "title": "Prehistoric to Gothic Art History (FA)",
+        "hours": "3"
+      },
+      {
+        "code": "ARTH 2720",
+        "title": "Renaissance to Contemporary Art History (FA)",
+        "hours": "3"
+      },
+      {
+        "code": "DANC 1010",
+        "title": "Dance in Culture (FA)",
+        "hours": "3"
+      },
+      {
+        "code": "IART 1010",
+        "title": "Integrated Arts (FA)",
+        "hours": "3"
+      },
+      {
+        "code": "MUSC 1010",
+        "title": "Introduction to Music (FA)",
+        "hours": "3"
+      },
+      {
+        "code": "MUSC 1020",
+        "title": "Popular Music in America (FA)",
+        "hours": "3"
+      },
+      {
+        "code": "MUSC 1050",
+        "title": "Introduction to World Music (FA)",
+        "hours": "3"
+      },
+      {
+        "code": "MUSC 1236",
+        "title": "Survey of Jazz History (FA)",
+        "hours": "3"
+      },
+      {
+        "code": "MUSC 1513",
+        "title": "Topics in Popular Music: Taylor Swift",
+        "hours": "3"
+      },
+      {
+        "code": "THEA 1013",
+        "title": "Introduction to Theatre (FA)",
+        "hours": "3"
+      }
+    ]
+  },
+  "HU": {
+    "name": "Literature/Humanities",
+    "label": "LITERATURE/HUMANITIES (HU, GC)",
+    "hours": "3",
+    "courses": [
+      {
+        "code": "COMM 1020",
+        "title": "Public Speaking (HU, GC)",
+        "hours": "3"
+      },
+      {
+        "code": "EHUM 1010",
+        "title": "Introduction to Environmental Humanities",
+        "hours": "3"
+      },
+      {
+        "code": "ENGL 2200",
+        "title": "Introduction to Literature (HU, GC)",
+        "hours": "3"
+      },
+      {
+        "code": "ENGL 2201",
+        "title": "Literature and the Land (HU, GC)",
+        "hours": "3"
+      },
+      {
+        "code": "ENGL 2250R",
+        "title": "Creative Writing",
+        "hours": "3"
+      },
+      {
+        "code": "ENGL 2270",
+        "title": "Introduction to Early World Literature (HU, GC)",
+        "hours": "3"
+      },
+      {
+        "code": "ENGL 2280",
+        "title": "Introduction to Modern World Literature (HU, GC)",
+        "hours": "3"
+      },
+      {
+        "code": "ENGL 2330",
+        "title": "Children's Literature (HU, GC)",
+        "hours": "3"
+      },
+      {
+        "code": "ENGL 2335",
+        "title": "Multi-Cultural Child/Young Adult Literature (HU, GC)",
+        "hours": "3"
+      },
+      {
+        "code": "ENGL 2400",
+        "title": "American Lit Before 1865 (HU, GC)",
+        "hours": "3"
+      },
+      {
+        "code": "ENGL 2410",
+        "title": "American Lit After 1865 (HU, GC)",
+        "hours": "3"
+      },
+      {
+        "code": "ENGL 2500",
+        "title": "British Literature Before 1800 (HU, GC)",
+        "hours": "3"
+      },
+      {
+        "code": "ENGL 2510",
+        "title": "British Literature After 1800 (HU, GC)",
+        "hours": "3"
+      },
+      {
+        "code": "ENGL 2600",
+        "title": "Critical Introduction to Literature (HU, GC)",
+        "hours": "3"
+      },
+      {
+        "code": "HUM 1010",
+        "title": "Humanities Through the Arts (HU, GC)",
+        "hours": "3"
+      },
+      {
+        "code": "HUM 1040",
+        "title": "East Asian Art & Culture (HU,GC)",
+        "hours": "3"
+      },
+      {
+        "code": "PHIL 1000",
+        "title": "Intro to Philosophy (HU, GC)",
+        "hours": "3"
+      },
+      {
+        "code": "PHIL 1250",
+        "title": "Reasoning and Rational Decision-Making (HU, GC)",
+        "hours": "3"
+      },
+      {
+        "code": "PHIL 2050",
+        "title": "Social Ethics (HU, GC)",
+        "hours": "3"
+      },
+      {
+        "code": "THEA 1023",
+        "title": "Understanding Film (HU, GC)",
+        "hours": "3"
+      }
+    ]
+  },
+  "SS": {
+    "name": "Social & Behavioral Sciences",
+    "label": "SOCIAL & BEHAVIORAL SCIENCES (SS, GC)",
+    "hours": "3",
+    "courses": [
+      {
+        "code": "ANTH 1010",
+        "title": "Cultural Anthropology (SS, GC)",
+        "hours": "3"
+      },
+      {
+        "code": "COMM 1270",
+        "title": "Critical Thinking and Communicating (SS)",
+        "hours": "3"
+      },
+      {
+        "code": "COMM 2110",
+        "title": "Interpersonal Communication (SS, GC)",
+        "hours": "3"
+      },
+      {
+        "code": "COMM 3190",
+        "title": "Intercultural Communication (SS, GC)",
+        "hours": "3"
+      },
+      {
+        "code": "ECON 1010",
+        "title": "Economics of Social Issues (SS, GC)",
+        "hours": "3"
+      },
+      {
+        "code": "ECON 2010",
+        "title": "Micro Economics (SS, GC)",
+        "hours": "3"
+      },
+      {
+        "code": "ECON 2020",
+        "title": "Macro Economics (SS, GC)",
+        "hours": "3"
+      },
+      {
+        "code": "EDUC 2400",
+        "title": "Foundations Multicultural/ESL (SS, GC, ALCI)",
+        "hours": "3"
+      },
+      {
+        "code": "FIN 1750",
+        "title": "Personal Finance: Financial Citizenship in Social and Economic Systems (SS, GC)",
+        "hours": "3"
+      },
+      {
+        "code": "FSHD 1500",
+        "title": "Human Development Lifespan (SS, GC)",
+        "hours": "3"
+      },
+      {
+        "code": "FSHD 2400",
+        "title": "Family Relationships (SS, GC)",
+        "hours": "3"
+      },
+      {
+        "code": "HIST 1100",
+        "title": "Western Civilization: From Pre-History to 1715 (SS, GC)",
+        "hours": "3"
+      },
+      {
+        "code": "HIST 1110",
+        "title": "Western Civilization: From 1715 to Present (SS, GC)",
+        "hours": "3"
+      },
+      {
+        "code": "HIST 1500",
+        "title": "World History to 1500 (SS, GC)",
+        "hours": "3"
+      },
+      {
+        "code": "HIST 1510",
+        "title": "World History Since 1500 (SS, GC)",
+        "hours": "3"
+      },
+      {
+        "code": "HIST 2700",
+        "title": "U.S. History to 1877",
+        "hours": "3"
+      },
+      {
+        "code": "HIST 2710",
+        "title": "U.S. History Since 1877",
+        "hours": "3"
+      },
+      {
+        "code": "MDIA 2010",
+        "title": "Media and Pop Culture (SS, GC)",
+        "hours": "3"
+      },
+      {
+        "code": "POLS 2100",
+        "title": "Introduction to International Relations (SS, GC)",
+        "hours": "3"
+      },
+      {
+        "code": "POLS 2200",
+        "title": "Intro to Comparative Politics (SS, GC)",
+        "hours": "3"
+      },
+      {
+        "code": "PSY 1010",
+        "title": "General Psychology (SS, GC)",
+        "hours": "3"
+      },
+      {
+        "code": "PSY 1100",
+        "title": "Human Development Through Lifespan (SS, GC)",
+        "hours": "3"
+      },
+      {
+        "code": "PSY 2800",
+        "title": "Human Sexuality in a Diverse Society (SS, GC)",
+        "hours": "3"
+      },
+      {
+        "code": "RSM 1110",
+        "title": "Leisure in Society (SS, GC)",
+        "hours": "3"
+      },
+      {
+        "code": "SOC 1010",
+        "title": "Introduction to Sociology (SS, GC)",
+        "hours": "3"
+      },
+      {
+        "code": "SOC 1020",
+        "title": "Social Problems (SS, GC)",
+        "hours": "3"
+      },
+      {
+        "code": "SOC 2370",
+        "title": "Gender in Contemporary Society (SS)",
+        "hours": "3"
+      },
+      {
+        "code": "SOC 2600",
+        "title": "Sociology of the Family (SS, GC)",
+        "hours": "3"
+      },
+      {
+        "code": "SOC 2630",
+        "title": "Sociology of Racial and Ethnic Relations (SS)",
+        "hours": "3"
+      }
+    ]
+  }
+}
