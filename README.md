@@ -6,6 +6,8 @@ This project is a transfer equivalency tool for Utah Tech University that allows
 - Compare them against degree requirements
 - Track progress toward General Education and Major requirements
 
+![Transfer Guide Website](images/webpage.png)
+
 Features:
 - Transcript upload (PDF + image support)
 - AI-based course extraction using OpenAI API **Please note that the file upload uses an OpenAI API. To get the upload program working, you will need to connect an API key. 
